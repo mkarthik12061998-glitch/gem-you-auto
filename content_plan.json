@@ -1,143 +1,143 @@
 {
   "lessons": [
     {
-      "chapter": "AI Foundations & Core Mechanics",
-      "part": "Deep Dive into Transformers",
-      "title": "Attention Mechanism & Transformers: How AI Pays Attention like a Selective Listener",
+      "chapter": 5,
+      "part": 21,
+      "title": "Mixture of Experts (MoE): Hiring a Team of Specialists Instead of One Master of All Trades",
       "status": "complete",
       "youtube_id": null
     },
     {
-      "chapter": "AI Foundations & Core Mechanics",
-      "part": "Embeddings & Vector Space",
-      "title": "Vector Embeddings & Vector Databases: Organizing Ideas in a 3D Library of Meaning",
-      "status": "complete",
+      "chapter": 5,
+      "part": 22,
+      "title": "Speculative Decoding: Fast Typing with an AI Auto-Complete Assistant",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": "AI Security & Guardrails",
-      "part": "AI Safety & Red Teaming",
-      "title": "Prompt Injection & AI Security: Locking the Doors Against Digital Hypnotists",
-      "status": "complete",
+      "chapter": 5,
+      "part": 23,
+      "title": "GraphRAG & Knowledge Graphs: Connecting Dots in a Web of Clues for Bulletproof Answers",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": "Advanced Agentic Systems",
-      "part": "Multi-Agent Frameworks & LangGraph",
-      "title": "Multi-Agent Orchestration & LangGraph: Conducting an Orchestrated Symphony of AI Assistants",
-      "status": "complete",
+      "chapter": 5,
+      "part": 24,
+      "title": "AI Guardrails & NeMo Guardrails: Hiring Digital Bouncers to Keep Your App Safe and Polite",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": "Advanced Agentic Systems",
-      "part": "Long-Term Memory Architectures",
-      "title": "Agentic Memory Systems: Giving AI a Brain with Short-Term and Long-Term Filing Cabinets",
-      "status": "complete",
+      "chapter": 6,
+      "part": 25,
+      "title": "Synthetic Data Generation: Cooking Up Infinite Practice Exams for Training Smaller AI",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": "Model Alignment & Reinforcement Learning",
-      "part": "RLHF & Direct Preference Optimization",
-      "title": "RLHF & DPO: Teaching AI Good Manners with Gold Stars and Helpful Feedback",
-      "status": "complete",
+      "chapter": 6,
+      "part": 26,
+      "title": "LLM Evaluation & Benchmarking: Grading AI Report Cards with Automated Exam Proctors",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": "Structured Outputs & Tool Integration",
-      "part": "Schema Enforcement & APIs",
-      "title": "Structured Outputs & Function Calling: Teaching AI to Speak Fluent JSON and Follow Rules",
-      "status": "complete",
+      "chapter": 6,
+      "part": 27,
+      "title": "Reasoning Models & Test-Time Compute: Giving AI Extra Scratchpad Time Before Answering",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": "Model Fine-Tuning Internals",
-      "part": "Parameter-Efficient Fine-Tuning",
-      "title": "LoRA & QLoRA: Customizing Huge AI Models by Adding Sticky Notes Instead of Rewriting the Book",
-      "status": "complete",
+      "chapter": 6,
+      "part": 28,
+      "title": "RAG Evaluation Frameworks (Ragas & TruLens): Checking if Your AI Reader Actually Understood the Book",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": "Multimodal Deep Dive",
-      "part": "Vision Transformers & Diffusion",
-      "title": "Vision Transformers & Image Generation: How AI Paints Pictures from Words like a Digital Artist",
-      "status": "complete",
+      "chapter": 7,
+      "part": 29,
+      "title": "Local AI Deployment & Ollama: Running Powerful AI Brains on Your Own Laptop",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": "Multimodal Deep Dive",
-      "part": "Real-Time Voice AI",
-      "title": "Real-Time Voice AI & Speech Pipelines: Building Voice Assistants that Listen and Talk Without Stuttering",
-      "status": "complete",
+      "chapter": 7,
+      "part": 30,
+      "title": "Semantic Routing & Intent Classification: Building Smart Traffic Lights for User Requests",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": "AI Architecture & Hardware Optimization",
-      "part": "Attention & Speed Optimizations",
-      "title": "FlashAttention & Quantization: Shrinking Big Math so AI Responds at Lightning Speed",
-      "status": "complete",
+      "chapter": 7,
+      "part": 31,
+      "title": "Human-in-the-Loop AI Workflows: Adding Emergency Brake Buttons to Autonomous Assistants",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": "Agentic Standards & Ecosystems",
-      "part": "Open Protocols & Tooling",
-      "title": "Model Context Protocol (MCP): Building Universal USB Ports for AI Tools and Data",
-      "status": "complete",
+      "chapter": 7,
+      "part": 32,
+      "title": "Knowledge Distillation: Condensing a Professor's Lifetime Wisdom into a Student Notebook",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": "Reinforcement Learning Foundations",
-      "part": "Decision-Making Algorithms",
-      "title": "Reinforcement Learning Fundamentals: Training AI Like a Dog Learning New Tricks through Rewards",
-      "status": "complete",
+      "chapter": 8,
+      "part": 33,
+      "title": "Fine-Tuning Vector Embeddings: Teaching Search Engines Your Company's Secret Slang",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": "Context Window Scaling",
-      "part": "Long Context & Attention Extensions",
-      "title": "Rotary Position Embeddings & Long Context: Finding a Lost Needle in a Mountain of Books",
-      "status": "complete",
+      "chapter": 8,
+      "part": 34,
+      "title": "Diffusion Model Internals: Un-Blurring Static Noise to Uncover Hidden Masterpieces",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": "Advanced Prompting & Reasoning",
-      "part": "Structured Thinking Frameworks",
-      "title": "Chain-of-Thought & Tree-of-Thoughts: Teaching AI to Draw Mind Maps Before Answering",
-      "status": "complete",
+      "chapter": 8,
+      "part": 35,
+      "title": "On-Device AI & Mobile SLMs: Fitting Smart AI Brains Inside Smartwatches and Microchips",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": "Data Engineering for AI",
-      "part": "Dataset Curation & Quality",
-      "title": "Dataset Engineering & Data Washing: Sorting Clean Ingredients Before Cooking AI Models",
-      "status": "complete",
+      "chapter": 8,
+      "part": 36,
+      "title": "Multimodal RAG (Text, Diagrams & Video): Building an AI Librarian That Reads Documents and Watches Movies",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": "Multimodal Agents",
-      "part": "Vision-Language-Action Models",
-      "title": "Vision-Language-Action Models: Giving AI Hands and Eyes to Interact with Computer Screens",
-      "status": "complete",
+      "chapter": 9,
+      "part": 37,
+      "title": "Prompt Compression & Token Pruning: Packing a Massive Suitcase using Vacuum Storage Bags",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": "Advanced Vector Retrieval",
-      "part": "Dense & Sparse Hybrid Systems",
-      "title": "SPLADE & ColBERT: Fine-Grained Search Mechanics that Read Between the Lines",
-      "status": "complete",
+      "chapter": 9,
+      "part": 38,
+      "title": "AutoGen & Swarm Frameworks: Letting Autonomous AI Teams Brainstorm in Digital Conference Rooms",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": "AI System Architecture",
-      "part": "Enterprise System Blueprints",
-      "title": "Enterprise AI System Design: Building High-Traffic, Fault-Tolerant AI Engines",
-      "status": "complete",
+      "chapter": 9,
+      "part": 39,
+      "title": "LLM Observability & Tracing: Installing X-Ray Security Cameras Inside Your AI Pipeline",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": "Next-Gen AI Architectures",
-      "part": "Beyond Transformers",
-      "title": "Mamba & State Space Models: Building the Next Generation of AI Beyond Attention Limits",
-      "status": "complete",
+      "chapter": 9,
+      "part": 40,
+      "title": "Autonomous Coding Agents & Software Engineering Architectures: Building an AI Software Developer Teammate",
+      "status": "pending",
       "youtube_id": null
     }
   ]
