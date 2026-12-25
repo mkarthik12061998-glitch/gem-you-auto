@@ -1,143 +1,143 @@
 {
   "lessons": [
     {
-      "chapter": 5,
+      "chapter": "Chapter 5: Agent Mechanics & Workflows",
       "part": 21,
-      "title": "Mixture of Experts (MoE): Hiring a Team of Specialists Instead of One Master of All Trades",
+      "title": "Tool Calling & Function Use: Giving AI a Swiss Army Knife to Interact with the Real World",
       "status": "complete",
       "youtube_id": null
     },
     {
-      "chapter": 5,
+      "chapter": "Chapter 5: Agent Mechanics & Workflows",
       "part": 22,
-      "title": "Speculative Decoding: Fast Typing with an AI Auto-Complete Assistant",
-      "status": "complete",
+      "title": "LangGraph & State Machines: Building Flowcharts and Guardrails for Complex AI Journeys",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 5,
+      "chapter": "Chapter 5: Agent Mechanics & Workflows",
       "part": 23,
-      "title": "GraphRAG & Knowledge Graphs: Connecting Dots in a Web of Clues for Bulletproof Answers",
-      "status": "complete",
+      "title": "AI Memory Systems (Episodic & Procedural): Keeping Sticky Notes on the Monitor vs. Storing Journals in the Attic",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 5,
+      "chapter": "Chapter 5: Agent Mechanics & Workflows",
       "part": 24,
-      "title": "AI Guardrails & NeMo Guardrails: Hiring Digital Bouncers to Keep Your App Safe and Polite",
-      "status": "complete",
+      "title": "Self-Correction & Reflection Loops: Teaching AI to Proofread and Fix Its Own Homework Before Submission",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 6,
+      "chapter": "Chapter 6: Model Internals & Architecture",
       "part": 25,
-      "title": "Synthetic Data Generation: Cooking Up Infinite Practice Exams for Training Smaller AI",
-      "status": "complete",
+      "title": "Tokenization Internals (BPE & SentencePiece): Chopping Words into Lego Bricks so AI Can Swallow Them",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 6,
+      "chapter": "Chapter 6: Model Internals & Architecture",
       "part": 26,
-      "title": "LLM Evaluation & Benchmarking: Grading AI Report Cards with Automated Exam Proctors",
-      "status": "complete",
+      "title": "Transformer Architecture Deep Dive: The Assembly Line of Attention Passing Notes in Class",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 6,
+      "chapter": "Chapter 6: Model Internals & Architecture",
       "part": 27,
-      "title": "Reasoning Models & Test-Time Compute: Giving AI Extra Scratchpad Time Before Answering",
-      "status": "complete",
+      "title": "Long-Context Windows & FlashAttention: Reading an Entire Encyclopedia vs. Reading Post-it Notes",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 6,
+      "chapter": "Chapter 6: Model Internals & Architecture",
       "part": 28,
-      "title": "RAG Evaluation Frameworks (Ragas & TruLens): Checking if Your AI Reader Actually Understood the Book",
-      "status": "complete",
+      "title": "Vector Database Internals (HNSW & IVF): Organizing a Massive Library with Smart Dewey Decimal Shortcuts",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 7,
+      "chapter": "Chapter 7: Model Optimization & Fine-Tuning",
       "part": 29,
-      "title": "Local AI Deployment & Ollama: Running Powerful AI Brains on Your Own Laptop",
-      "status": "complete",
+      "title": "Parameter-Efficient Fine-Tuning (LoRA & QLoRA): Customizing a Engine with Lightweight Snap-On Parts",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 7,
+      "chapter": "Chapter 7: Model Optimization & Fine-Tuning",
       "part": 30,
-      "title": "Semantic Routing & Intent Classification: Building Smart Traffic Lights for User Requests",
-      "status": "complete",
+      "title": "Model Quantization (GGUF, AWQ, GPTQ): Compressing 4K Movies to Run Smoothly on a Cheap Smart TV Box",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 7,
+      "chapter": "Chapter 7: Model Optimization & Fine-Tuning",
       "part": 31,
-      "title": "Human-in-the-Loop AI Workflows: Adding Emergency Brake Buttons to Autonomous Assistants",
-      "status": "complete",
+      "title": "Reinforcement Learning from Human Feedback (RLHF): Dog Training for AI by Giving Treats for Good Answers",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 7,
+      "chapter": "Chapter 7: Model Optimization & Fine-Tuning",
       "part": 32,
-      "title": "Knowledge Distillation: Condensing a Professor's Lifetime Wisdom into a Student Notebook",
-      "status": "complete",
+      "title": "Direct Preference Optimization (DPO): Teaching AI Right from Wrong Using A/B Voting Ballots",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 8,
+      "chapter": "Chapter 8: Enterprise RAG & Data Engineering",
       "part": 33,
-      "title": "Fine-Tuning Vector Embeddings: Teaching Search Engines Your Company's Secret Slang",
-      "status": "complete",
+      "title": "Hybrid Search & Re-Ranking: Combining Classic Keyword Searching with Mind-Reading Semantics",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 8,
+      "chapter": "Chapter 8: Enterprise RAG & Data Engineering",
       "part": 34,
-      "title": "Diffusion Model Internals: Un-Blurring Static Noise to Uncover Hidden Masterpieces",
-      "status": "complete",
+      "title": "Structured Outputs & JSON Mode: Forcing a Creative Poet to Fill Out Rigid Tax Forms Perfectly",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 8,
+      "chapter": "Chapter 8: Enterprise RAG & Data Engineering",
       "part": 35,
-      "title": "On-Device AI & Mobile SLMs: Fitting Smart AI Brains Inside Smartwatches and Microchips",
-      "status": "complete",
+      "title": "Semantic Caching: Saving Brainpower by Reusing Smart Answers for Repeat Questions",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 8,
+      "chapter": "Chapter 9: Advanced Multi-Agent & Production Systems",
       "part": 36,
-      "title": "Multimodal RAG (Text, Diagrams & Video): Building an AI Librarian That Reads Documents and Watches Movies",
-      "status": "complete",
+      "title": "CrewAI & Multi-Agent Orchestration: Assembling a Hollywood Film Crew with Clear Job Roles and a Director",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 9,
+      "chapter": "Chapter 9: Advanced Multi-Agent & Production Systems",
       "part": 37,
-      "title": "Prompt Compression & Token Pruning: Packing a Massive Suitcase using Vacuum Storage Bags",
-      "status": "complete",
+      "title": "Secure Code Execution & Sandboxing: Building a Glass Isolation Chamber to Safely Run AI-Generated Code",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 9,
+      "chapter": "Chapter 9: Advanced Multi-Agent & Production Systems",
       "part": 38,
-      "title": "AutoGen & Swarm Frameworks: Letting Autonomous AI Teams Brainstorm in Digital Conference Rooms",
-      "status": "complete",
+      "title": "AI Safety, Red Teaming & Alignment: Hiring Ethical Hackers to Stress-Test Your AI Fortress",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 9,
+      "chapter": "Chapter 9: Advanced Multi-Agent & Production Systems",
       "part": 39,
-      "title": "LLM Observability & Tracing: Installing X-Ray Security Cameras Inside Your AI Pipeline",
-      "status": "complete",
+      "title": "Vision-Language Fine-Tuning: Teaching an AI Specialist to Read Custom Medical Scans and Blueprints",
+      "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 9,
+      "chapter": "Chapter 9: Advanced Multi-Agent & Production Systems",
       "part": 40,
-      "title": "Autonomous Coding Agents & Software Engineering Architectures: Building an AI Software Developer Teammate",
-      "status": "complete",
+      "title": "Full-Stack AI System Architecture: Blueprinting an Enterprise-Grade Production AI Ecosystem from Scratch",
+      "status": "pending",
       "youtube_id": null
     }
   ]
