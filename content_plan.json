@@ -32,7 +32,7 @@
       "chapter": "Chapter 6: Model Internals & Architecture",
       "part": 25,
       "title": "Tokenization Internals (BPE & SentencePiece): Chopping Words into Lego Bricks so AI Can Swallow Them",
-      "status": "pending",
+      "status": "complete",
       "youtube_id": null
     },
     {
